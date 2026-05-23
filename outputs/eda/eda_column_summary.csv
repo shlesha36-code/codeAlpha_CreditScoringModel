@@ -1,0 +1,9 @@
+Column,DType,Missing,Unique Values
+Age,int64,0,29
+Gender,str,0,2
+Income,int64,0,52
+Education,str,0,5
+Marital Status,str,0,2
+Number of Children,int64,0,4
+Home Ownership,str,0,2
+Credit Score,str,0,3
